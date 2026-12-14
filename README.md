@@ -3,7 +3,7 @@
 Hi! I'm **Eliott** welcome to my Github.   
  
 ## About Me
-I'm a 26y 🇫🇷 developer, currently working as a frontend web and mobile development in free-lance  
+I'm a 26y 🇫🇷 developer, currently working as a fullstack web and mobile development.  
 Apart from that, my other passions include art (especially cinema and music) and travelling.  
 In my github you can find school projects I worked on and also some personal projects that I have realised to learn new stuff.  
 
@@ -14,8 +14,8 @@ In my github you can find school projects I worked on and also some personal pro
     Teaching assistant - Programming (C/Js).  
 - 2022 ➝ 2023: *Royal Melbourne Institute of Technology*.  
     Exchange Student - Computer Science.   
-- 2023 ➝ now: *Freelance*  
-    Front-end web & mobile developer.
+- 2023 ➝ now: *Fullstack developer*  
+    Front-end web & mobile developer, backend developer, devops, Shopify app developer, iOS app developer.
 
   
   
